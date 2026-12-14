@@ -1,0 +1,10 @@
+{
+  "description": "Le site de l’APEL Pays Basque informe les familles sur ses missions et actualités, et offre aux APEL locales un espace privé pour accéder aux ressources et gérer leurs démarches.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
