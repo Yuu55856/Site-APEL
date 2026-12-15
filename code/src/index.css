@@ -475,4 +475,13 @@ td strong { color: var(--ink); }
   .table-tools select, .table-tools > input, .search-input { width: 100%; }
   .content-list article { grid-template-columns: 75px 1fr; }
   .content-list .table-actions { grid-column: 2; }
+  /* Fonds bleu clair à la place des photos du Pays Basque */
+.hero-blue-background,
+.engagement-blue-background,
+.image-frame-blue,
+.article-blue-background,
+.login-blue-background {
+  background:
+    radial-gradient(ellipse at 75% 30%, rgba(29, 179, 174, 0.18), transparent 55%),
+    linear-gradient(120deg, #eaf7fc 0%, #dff2f8 55%, #edf8fa 100%);
 }
