@@ -485,3 +485,4 @@ td strong { color: var(--ink); }
     radial-gradient(ellipse at 75% 30%, rgba(29, 179, 174, 0.18), transparent 55%),
     linear-gradient(120deg, #eaf7fc 0%, #dff2f8 55%, #edf8fa 100%);
 }
+}
