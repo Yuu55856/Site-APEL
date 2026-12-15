@@ -130,7 +130,15 @@
 .engagement { padding: 110px 0; background: #293139; color: #fff; }
 .engagement-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 85px; align-items: center; }
 .engagement-photo { position: relative; min-height: 510px; }
-.engagement-photo img { position: absolute; width: 88%; height: 100%; object-fit: cover; right: 0; }
+.engagement-photo img {
+  position: absolute;
+  width: 65%;
+  height: 65%;
+  object-fit: contain;
+  object-position: center;
+  right: 5%;
+  top: 10%;
+}
 .engagement-photo::before { content: ''; position: absolute; width: 57%; height: 70%; border: 3px solid var(--turquoise); left: 0; top: -28px; z-index: 0; }
 .photo-caption { position: absolute; bottom: 28px; left: 0; z-index: 2; background: rgb(29, 179, 174); padding: 19px 25px; font-family: 'Fjalla One'; font-size: 1.05rem; line-height: 1.45; }
 .engagement-copy .section-heading { margin-bottom: 25px; }
