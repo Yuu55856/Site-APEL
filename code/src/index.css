@@ -80,8 +80,8 @@
 .hero { min-height: 660px; height: calc(100vh - 86px); max-height: 790px; position: relative; overflow: hidden; background: linear-gradient(120deg, #eaf7fc 0%, #dff2f8 55%, #edf8fa 100%); }
 .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .hero-wash { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(234,247,252,.35), rgba(223,242,248,.08)); }
-.hero-content { height: 100%; position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; color: white; padding-bottom: 35px; }
-.hero-content .script { font-size: clamp(2.2rem, 4vw, 3.5rem); color: #fff; transform: rotate(-3deg); margin-bottom: 2px; }
+.hero-content { height: 100%; position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; color: #263038; padding-bottom: 35px; }
+.hero-content .script { font-size: clamp(2.2rem, 4vw, 3.5rem); color: #087f7c; transform: rotate(-3deg); margin-bottom: 2px; }
 .hero h1 { width: 970px; height: 192px; max-width: 100%; font-family: 'Fjalla One', sans-serif; font-weight: 400; font-size: clamp(3.7rem, 7vw, 6.8rem); line-height: .94; letter-spacing: -.02em; }
 .hero h1 em { font-style: normal; color: var(--turquoise); }
 .hero-content > p { max-width: 570px; font-size: 1rem; line-height: 1.8; margin: 26px 0 32px; }
