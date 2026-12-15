@@ -1,7 +1,7 @@
 import { FormEvent, ReactNode, useEffect, useState } from 'react'
 import logoApelPaysBasque from './assets/logo-apel-pays-basque.jpg'
 import logoEmblemeDroite from './assets/logo-embleme-droite.jpg'
-import paysBasqueCoastImage from './assets/pays-basque-coast.png'
+
 import footerLogoApelPaysBasque from './imports/Apel-Logo-De_partement-2019_Blanc__1_-3.png'
 import member01 from './assets/team/membre-01.jpg'
 import member02 from './assets/team/membre-02.jpg'
@@ -239,7 +239,7 @@ function Home({ go }: { go: (page: Page) => void }) {
   return (
     <>
       <section className="hero">
-        <img src={paysBasqueCoastImage} alt="Vue sur la côte et les reliefs du Pays Basque" />
+        <div className="hero-blue-background" />
         <div className="hero-wash" />
         <div className="container hero-content">
           <span className="script">Ongi etorri !</span>
@@ -279,7 +279,7 @@ function Home({ go }: { go: (page: Page) => void }) {
 
       <section className="engagement">
         <div className="container engagement-grid">
-          <div className="engagement-photo"><img src={paysBasqueCoastImage} alt="Vue sur la côte et les reliefs du Pays Basque" /><span className="photo-caption">Donner un peu de temps,<br /><strong>faire beaucoup ensemble.</strong></span></div>
+          <div className="engagement-photo engagement-blue-background"><span className="photo-caption">Donner un peu de temps,<br /><strong>faire beaucoup ensemble.</strong></span></div>
           <div className="engagement-copy"><SectionTitle eyebrow="Faire partie du mouvement" title="Pourquoi s’engager ?" /><p>Parce qu’une APEL, ce sont avant tout des parents qui donnent un peu de leur temps pour beaucoup de projets.</p><p>Quelques heures dans l’année ou un engagement plus régulier : chaque bénévole contribue à faire vivre son établissement et à renforcer les liens entre les familles, les équipes éducatives et les élèves.</p><blockquote>Ensemble, nous faisons grandir bien plus qu’une association : nous faisons vivre une communauté éducative.</blockquote><Button onClick={() => go('missions')} icon="arrow">Découvrir comment s’engager</Button></div>
         </div>
       </section>
@@ -316,7 +316,7 @@ function PageHero({ eyebrow, title, text, turquoiseEyebrow = false }: { eyebrow:
 function AboutPage() {
   return <>
     <PageHero eyebrow="Notre association" title="Qui sommes-nous ?" text="Une association proche du terrain, au service des parents et des communautés éducatives du Pays Basque." turquoiseEyebrow />
-    <section className="section"><div className="container content-split"><div><SectionTitle title="Un réseau engagé et solidaire" /><p className="lead">L’APEL Pays Basque rassemble et accompagne les APEL des établissements catholiques du territoire.</p><p>Composée de parents bénévoles, elle soutient les associations locales dans leurs projets, leur fonctionnement et leur développement. Elle connaît les réalités du territoire et représente les familles auprès des instances locales.</p><p>Elle est notamment l’interlocuteur privilégié des présidents d’APEL et participe aux instances de l’enseignement catholique.</p></div><div className="image-frame"><img src={paysBasqueCoastImage} alt="Vue sur la côte et les reliefs du Pays Basque" /><span>Proches du terrain</span></div></div></section>
+    <section className="section"><div className="container content-split"><div><SectionTitle title="Un réseau engagé et solidaire" /><p className="lead">L’APEL Pays Basque rassemble et accompagne les APEL des établissements catholiques du territoire.</p><p>Composée de parents bénévoles, elle soutient les associations locales dans leurs projets, leur fonctionnement et leur développement. Elle connaît les réalités du territoire et représente les familles auprès des instances locales.</p><p>Elle est notamment l’interlocuteur privilégié des présidents d’APEL et participe aux instances de l’enseignement catholique.</p></div><div className="image-frame image-frame-blue"><span>Proches du terrain</span></div></div></section>
     <section className="section soft-section"><div className="container"><SectionTitle eyebrow="Comprendre le réseau" title="Organisation de l’APEL" center /><div className="network"><div className="network-pair"><article><strong>APEL Pays Basque</strong><span>Territoire départemental</span></article></div><span className="network-line" /><article><strong>APEL AQUITAINE</strong><span>Coordination académique</span></article><span className="network-line" /><article className="national"><strong>APEL Nationale</strong><span>Premier mouvement de parents d’élèves de l’enseignement libre</span></article></div></div></section>
     <section className="section about-team-section"><div className="container"><SectionTitle eyebrow="Les visages de l’association" title="Des parents bénévoles" intro="Les photographies, noms et fonctions officiels seront intégrés ici après validation." /><MemberCarousel /></div></section>
   </>
@@ -335,7 +335,7 @@ function NewsPage({ go }: { go: (page: Page) => void }) {
 }
 
 function ArticlePage({ go }: { go: (page: Page) => void }) {
-  return <main className="article-page"><div className="container article-container"><button className="back-link" onClick={() => go('news')}><Icon name="arrow" size={18} /> Retour aux actualités</button><span className="news-date">EXEMPLE TEMPORAIRE · DATE À VENIR</span><h1>Titre de l’actualité à venir</h1><p className="article-lead">Cette page présente le modèle qui accueillera les futures actualités de l’APEL Pays Basque.</p><img src={paysBasqueCoastImage} alt="Vue sur la côte et les reliefs du Pays Basque" /><div className="article-copy"><p>Le contenu définitif sera publié par l’équipe de l’APEL Pays Basque. Cette mise en page permet de présenter une information de façon claire, agréable et accessible sur tous les écrans.</p><h2>Un intertitre pour structurer l’article</h2><p>Les actualités pourront mettre en avant les rencontres du réseau, des ressources utiles, des retours sur les actions menées et les informations importantes pour les familles et les associations locales.</p><blockquote>Un espace vivant pour partager les initiatives et renforcer les liens au sein du réseau.</blockquote></div></div></main>
+  return <main className="article-page"><div className="container article-container"><button className="back-link" onClick={() => go('news')}><Icon name="arrow" size={18} /> Retour aux actualités</button><span className="news-date">EXEMPLE TEMPORAIRE · DATE À VENIR</span><h1>Titre de l’actualité à venir</h1><p className="article-lead">Cette page présente le modèle qui accueillera les futures actualités de l’APEL Pays Basque.</p><div className="article-blue-background" aria-hidden="true" /><div className="article-copy"><p>Le contenu définitif sera publié par l’équipe de l’APEL Pays Basque. Cette mise en page permet de présenter une information de façon claire, agréable et accessible sur tous les écrans.</p><h2>Un intertitre pour structurer l’article</h2><p>Les actualités pourront mettre en avant les rencontres du réseau, des ressources utiles, des retours sur les actions menées et les informations importantes pour les familles et les associations locales.</p><blockquote>Un espace vivant pour partager les initiatives et renforcer les liens au sein du réseau.</blockquote></div></div></main>
 }
 
 function ContactPage() {
@@ -407,7 +407,7 @@ function ContactPage() {
 }
 
 function LoginPage({ go }: { go: (page: Page) => void }) {
-  return <main className="login-page"><div className="login-visual"><img src={paysBasqueCoastImage} alt="Vue sur la côte et les reliefs du Pays Basque" /><div className="login-overlay"><Logo /><blockquote>Un espace simple et pratique pour accompagner votre APEL au quotidien.</blockquote></div></div><div className="login-panel"><button className="back-link" onClick={() => go('home')}><Icon name="arrow" size={18} /> Retour au site</button><div className="login-box"><span className="icon-box"><Icon name="lock" /></span><span className="eyebrow">Espace réservé</span><h1>Connexion à<br />votre espace APEL</h1><p>Accédez à vos documents et à vos démarches.</p><label>Adresse e-mail ou identifiant<input type="email" placeholder="votre@email.fr" /></label><label>Mot de passe<input type="password" placeholder="Votre mot de passe" /></label><button className="forgot">Mot de passe oublié ?</button><Button onClick={() => go('apel-dashboard')} icon="arrow">Se connecter</Button><p className="demo-note">Prototype : aucun compte réel n’est nécessaire.</p><div className="demo-links"><button onClick={() => go('apel-dashboard')}>Voir l’espace APEL</button><button onClick={() => go('admin-dashboard')}>Voir l’administration</button></div></div></div></main>
+  return <main className="login-page"><div className="login-visual"><div className="login-blue-background" /><div className="login-overlay"><Logo /><blockquote>Un espace simple et pratique pour accompagner votre APEL au quotidien.</blockquote></div></div><div className="login-panel"><button className="back-link" onClick={() => go('home')}><Icon name="arrow" size={18} /> Retour au site</button><div className="login-box"><span className="icon-box"><Icon name="lock" /></span><span className="eyebrow">Espace réservé</span><h1>Connexion à<br />votre espace APEL</h1><p>Accédez à vos documents et à vos démarches.</p><label>Adresse e-mail ou identifiant<input type="email" placeholder="votre@email.fr" /></label><label>Mot de passe<input type="password" placeholder="Votre mot de passe" /></label><button className="forgot">Mot de passe oublié ?</button><Button onClick={() => go('apel-dashboard')} icon="arrow">Se connecter</Button><p className="demo-note">Prototype : aucun compte réel n’est nécessaire.</p><div className="demo-links"><button onClick={() => go('apel-dashboard')}>Voir l’espace APEL</button><button onClick={() => go('admin-dashboard')}>Voir l’administration</button></div></div></div></main>
 }
 
 const apelNav: [string, Page, IconName][] = [
