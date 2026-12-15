@@ -279,7 +279,7 @@ function Home({ go }: { go: (page: Page) => void }) {
 
       <section className="engagement">
         <div className="container engagement-grid">
-          <div className="engagement-photo engagement-blue-background"><span className="photo-caption">Donner un peu de temps,<br /><strong>faire beaucoup ensemble.</strong></span></div>
+          <div className="engagement-photo engagement-blue-background"><img src={logoApelPaysBasque} alt="Logo APEL Pays Basque" /><span className="photo-caption">Donner un peu de temps,<br /><strong>faire beaucoup ensemble.</strong></span></div>
           <div className="engagement-copy"><SectionTitle eyebrow="Faire partie du mouvement" title="Pourquoi s’engager ?" /><p>Parce qu’une APEL, ce sont avant tout des parents qui donnent un peu de leur temps pour beaucoup de projets.</p><p>Quelques heures dans l’année ou un engagement plus régulier : chaque bénévole contribue à faire vivre son établissement et à renforcer les liens entre les familles, les équipes éducatives et les élèves.</p><blockquote>Ensemble, nous faisons grandir bien plus qu’une association : nous faisons vivre une communauté éducative.</blockquote><Button onClick={() => go('missions')} icon="arrow">Découvrir comment s’engager</Button></div>
         </div>
       </section>
